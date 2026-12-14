@@ -1,0 +1,243 @@
+/* Réinitialisation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corps de la page */
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f4f8;
+    color: #333;
+    padding: 30px;
+}
+
+/* Conteneur principal */
+.container {
+    max-width: 1150px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* En-tête */
+.entete {
+    margin-bottom: 30px;
+}
+
+.entete h1 {
+    color: #1976d2;
+    margin-bottom: 10px;
+}
+
+.entete p {
+    color: #777;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.actions button,
+.btnAjouter {
+    padding: 12px 18px;
+    background: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btnAjouter {
+    display: inline-block;
+}
+
+.actions button:hover,
+.btnAjouter:hover {
+    background: #125ca1;
+}
+
+/* Recherche */
+.recherche {
+    margin-bottom: 20px;
+}
+
+.recherche input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.recherche input:focus {
+    border-color: #1976d2;
+}
+
+/* Navigation */
+.navigation {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.navigation button {
+    background: none;
+    border: none;
+    color: #1976d2;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Résumé */
+.resume {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.resume div {
+    background: #edf4ff;
+    padding: 18px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.resume span {
+    color: #666;
+    font-size: 14px;
+}
+
+.resume strong {
+    font-size: 25px;
+    color: #1976d2;
+}
+
+/* Contenu */
+.contenu h2 {
+    margin-bottom: 20px;
+}
+
+/* Grille des fichiers */
+#listeFichiers {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 15px;
+}
+
+/* Carte */
+.fichier {
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 18px;
+    transition: 0.3s;
+}
+
+.fichier:hover {
+    background: #eef5ff;
+    transform: translateY(-3px);
+}
+
+/* Icône */
+.icone {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+/* Nom */
+.nomFichier {
+    font-weight: bold;
+    overflow-wrap: anywhere;
+    margin-bottom: 8px;
+}
+
+/* Informations */
+.informations {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+/* Boutons */
+.actionsFichier {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.actionsFichier button {
+    padding: 7px 9px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.btnOuvrir {
+    background: #1976d2;
+    color: white;
+}
+
+.btnRenommer {
+    background: #ffc107;
+}
+
+.btnSupprimer {
+    background: #dc3545;
+    color: white;
+}
+
+.btnTelecharger {
+    background: #198754;
+    color: white;
+}
+
+/* Message vide */
+.messageVide {
+    text-align: center;
+    color: #888;
+    padding: 30px;
+}
+
+/* Pied de page */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #999;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .resume {
+        grid-template-columns: 1fr;
+    }
+
+    #listeFichiers {
+        grid-template-columns: 1fr;
+    }
+}

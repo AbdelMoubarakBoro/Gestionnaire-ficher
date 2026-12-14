@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestionnaire de fichiers</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="entete">
+            <div>
+                <h1>Gestionnaire de fichiers</h1>
+                <p>Organisez vos fichiers et dossiers facilement.</p>
+            </div>
+        </header>
+
+        <main>
+
+            <!-- Barre d'actions -->
+            <section class="actions">
+
+                <button id="btnNouveauDossier">
+                    + Nouveau dossier
+                </button>
+
+                <label for="inputFichier" class="btnAjouter">
+                    + Ajouter des fichiers
+                </label>
+
+                <input
+                    type="file"
+                    id="inputFichier"
+                    multiple
+                    hidden
+                >
+
+            </section>
+
+            <!-- Recherche -->
+            <section class="recherche">
+
+                <input
+                    type="search"
+                    id="rechercheFichier"
+                    placeholder="Rechercher un fichier ou dossier..."
+                >
+
+            </section>
+
+            <!-- Navigation -->
+            <section class="navigation">
+
+                <button id="btnAccueil">Accueil</button>
+
+                <span id="cheminDossier"> / Mes fichiers</span>
+
+            </section>
+
+            <!-- Informations -->
+            <section class="resume">
+
+                <div>
+                    <span>Total des éléments</span>
+                    <strong id="totalElements">0</strong>
+                </div>
+
+                <div>
+                    <span>Fichiers</span>
+                    <strong id="totalFichiers">0</strong>
+                </div>
+
+                <div>
+                    <span>Dossiers</span>
+                    <strong id="totalDossiers">0</strong>
+                </div>
+
+            </section>
+
+            <!-- Liste des éléments -->
+            <section class="contenu">
+
+                <h2>Mes fichiers et dossiers</h2>
+
+                <div id="listeFichiers">
+
+                    <!-- JavaScript affichera les éléments ici -->
+
+                </div>
+
+                <p id="messageVide" class="messageVide">
+                    Aucun fichier ou dossier pour le moment.
+                </p>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Mon gestionnaire de fichiers - Projet JavaScript</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
